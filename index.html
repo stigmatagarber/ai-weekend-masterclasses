@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Два мастер-класса Павла Лебедева: ChatGPT Codex, вайбкодинг и ИИ-агенты.">
+<title>От задачи до результата с ИИ | iiuniversitet</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="wrap top-inner">
+<a class="brand" href="#main" aria-label="iiuniversitet, начало страницы"><img src="assets/logo.png" height="32" width="32" alt=""><b>iiuniversitet</b><span>Центр обучения нейросетям</span></a>
+<nav aria-label="Разделы страницы"><a href="#program">Программа</a><a href="#speaker">Спикер</a><a href="#faq">Вопросы</a></nav>
+<a class="button small" href="#signup" data-choice="both">Выбрать эфиры</a>
+</div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="headline">
+<div class="hero-copy">
+<p class="pill"><span aria-hidden="true"></span> Повторы мастер-классов · 19 и 20 декабря</p>
+<h1 id="headline">От задачи до<br> результата с ИИ <em>за два эфира</em></h1>
+<p class="lead">В субботу разберём, как собрать рабочий проект с Codex. В воскресенье покажем, как сделать сайт по описанию и поручить повторяющуюся задачу ИИ-агенту.</p>
+<div class="cta"><a class="button" href="#signup" data-choice="both">Записаться на оба эфира</a><a class="button outline" href="#program">Посмотреть программу</a></div>
+<div class="times" aria-label="Предварительное расписание">
+<div><strong>Суббота, 19 декабря</strong><span>10:00 мск · ChatGPT Codex</span></div>
+<div><strong>Воскресенье, 20 декабря</strong><span>19:00 мск · Вайбкодинг и агенты</span></div>
+</div>
+<p class="draft">Время предварительное</p>
+</div>
+<figure class="hero-picture">
+<img src="assets/hero.jpg" width="1440" height="1836" alt="Павел Лебедев с ноутбуком" fetchpriority="high">
+<figcaption><span class="hand one">опыт не нужен!</span><span class="hand two">одна регистрация</span><span class="sticker">Павел Лебедев</span></figcaption>
+</figure>
+</section>
+<section class="program wrap" id="program" aria-labelledby="topic">
+<div class="section-title"><p class="eyebrow">ПРОГРАММА ВЫХОДНЫХ</p><h2 id="topic">Два эфира, <em>две разные задачи</em></h2><p>Можно начать с любого или посмотреть оба.</p></div>
+<div class="program-grid">
+<article class="card codex"><div class="date"><span>Суббота, 19 декабря</span><strong>10:00 мск</strong></div><h3>ChatGPT Codex <em>за вечер</em></h3><p class="card-intro">Как поручить Codex рабочий проект, а не только задать вопрос в чате.</p><ul><li>Дать Codex задачу и исходные файлы.</li><li>Собрать первую версию сайта или формы.</li><li>Проверить, что работает, и внести правки.</li></ul><a href="#signup" class="button outline" data-choice="codex">Выбрать субботний эфир</a></article>
+<article class="card vibe"><div class="date"><span>Воскресенье, 20 декабря</span><strong>19:00 мск</strong></div><h3>Вайбкодинг и <em>ИИ-агенты</em> за вечер</h3><p class="card-intro">Как перейти от описания идеи к прототипу и понять, какую работу можно отдать агенту.</p><ul><li>Описать страницу или инструмент обычными словами.</li><li>Выбрать повторяющуюся задачу для агента.</li><li>Задать правила проверки и решить, где нужно ваше участие.</li></ul><a href="#signup" class="button outline" data-choice="vibe">Выбрать воскресный эфир</a></article>
+</div>
+</section>
+<section class="registration wrap" id="signup" aria-labelledby="signup-title">
+<div class="reg-shell">
+<div class="reg-copy"><p class="eyebrow">РЕГИСТРАЦИЯ</p><h2 id="signup-title" tabindex="-1">Какие эфиры <em>вам подходят?</em></h2><p>Почту нужно указать один раз, даже если вы выбираете оба эфира.</p><p class="reg-note">В макете можно проверить форму. Заявки не отправляются, время ещё не утверждено.</p></div>
+<form id="selection" method="dialog" novalidate>
+<fieldset><legend>Выберите один или оба эфира</legend>
+<label class="choice"><input type="checkbox" value="codex" id="pick-codex" checked><span><strong>ChatGPT Codex за вечер</strong><small>Суббота, 19 декабря · 10:00 мск</small></span></label>
+<label class="choice"><input type="checkbox" value="vibe" id="pick-vibe" checked><span><strong>Вайбкодинг и ИИ-агенты за вечер</strong><small>Воскресенье, 20 декабря · 19:00 мск</small></span></label>
+</fieldset>
+<div class="email"><label for="email">Электронная почта</label><input id="email" type="email" inputmode="email" autocomplete="off" placeholder="name@example.com" required></div>
+<p id="error" class="error" role="alert" hidden></p>
+<button type="submit" class="button wide" id="submit-btn">Проверить выбор: оба эфира</button>
+<noscript><p>Для проверки формы включите JavaScript. Заявки в этом макете не принимаются.</p></noscript>
+<section id="confirmation" class="confirmation" tabindex="-1" hidden aria-labelledby="confirmation-title"><h3 id="confirmation-title">Так будет выглядеть ваш выбор</h3><ul id="chosen"></ul><p>Это предпросмотр. Заявка не отправлена, почта не сохранена.</p></section>
+</form>
+</div>
+</section>
+<section class="speaker wrap" id="speaker" aria-labelledby="speaker-title">
+<img src="assets/author.jpg" width="2560" height="1700" loading="lazy" alt="Павел Лебедев">
+<div><p class="eyebrow">СПИКЕР ОБОИХ ЭФИРОВ</p><h2 id="speaker-title">Павел <em>Лебедев</em></h2><p>Основатель центра обучения нейросетям iiuniversitet. Проводит корпоративные тренинги и консультирует команды по внедрению ИИ.</p></div>
+</section>
+<section class="faq wrap" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">Частые <em>вопросы</em></h2><div>
+<details><summary>Нужно ли смотреть оба эфира?</summary><p>Нет, у каждого своя тема. В форме можно выбрать один или оба.</p></details>
+<details><summary>Я не умею программировать. Мне подойдёт?</summary><p>Да. Начнём с обычного описания задачи и покажем, как проверить результат.</p></details>
+<details><summary>В каком часовом поясе указано время?</summary><p>По Москве. Время в этом макете предварительное.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#main"><img src="assets/logo.png" width="32" height="32" alt=""><b>iiuniversitet</b></a><span>Центр обучения нейросетям</span><a href="https://t.me/pmlebedev_support">Служба заботы</a><a href="https://kurs.iiuniversitet.ru/policy_privacy">Политика обработки данных</a></div></footer>
+</body></html>
